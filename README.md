@@ -16,8 +16,7 @@ This project measures temperature using a TMP36 temperature sensor and displays 
 The TMP36 outputs an analog voltage proportional to temperature. Arduino reads this voltage through analog pin A0 and converts it into temperature using ADC conversion. The value is displayed in the Serial Monitor.
 
 ## 📊 Output
-(Add screenshot of Serial Monitor here if available)
-
+![output](output.png)
 ## 🚀 Future Improvements
 - Add LCD display
 - Add buzzer alert for high temperature
